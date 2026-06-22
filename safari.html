@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safari Booking | Central Zoo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styling.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    <link rel="shortcut icon" href="./CONTENT/FAV_ICON-removebg-preview.png" type="image/x-icon">
+</head>
+
+<!-- NAVBAR -->
+
+<body>
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container nav-contain d-flex justify-content-between align-items-center">
+            <a href="index.html" class="logo navbar-brand m-0">
+                <img src="./CONTENT/LOGO.png" alt="Central Zoo Logo">
+            </a>
+    
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+    
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="nav-links navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About us</a></li>
+                    
+                    <!-- ANIMALS DROPDOWN START -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link id-animals dropdown-toggle" href="animals.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Animals
+                        </a>
+                        <ul class="dropdown-menu custom-dropdown-menu">
+                            <li><a class="dropdown-item" href="mammals.html">Mammals</a></li>
+                            <li><a class="dropdown-item" href="birds.html">Birds Sanctuary</a></li>
+                            <li><a class="dropdown-item" href="reptiles.html">Reptiles</a></li>
+                            <li><a class="dropdown-item" href="aquatic.html">Aquatic Life</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item fw-bold text-center text-success" href="animals.html">View All Categories</a></li>
+                        </ul>
+                    </li>
+                    <!-- ANIMALS DROPDOWN END -->
+    
+                    <li class="nav-item"><a class="nav-link active" href="safari.html">Safari booking</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="events.html">Events</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact us</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- SAFARI SECTION -->
+    <section class="same safari-hero">
+        <div class="container">
+            <h1 data-aos="zoom-in">Experience The Wild</h1>
+            <p>Book your adventure and explore the majestic wildlife at
+                Central Zoo.</p>
+        </div>
+    </section>
+
+    <section class="safari-packages">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-aos="zoom-in">Our Safari Tours</h2>
+                <p>Select a tour that fits your adventure spirit</p>
+            </div>
+
+            <div class="packages-grid" data-aos="zoom-out">
+                <div class="pkg-card">
+                    <div class="pkg-header">
+                        <h3>Day Expedition</h3>
+                        <div class="price">$15<span>/person</span></div>
+                    </div>
+                    <ul class="pkg-features">
+                        <li>Guided Jeep Tour</li>
+                        <li>Land Animals Zone</li>
+                        <li>2 Hours Duration</li>
+                    </ul>
+                    <a href="#booking-form" class="btn-select">Select Slot</a>
+                </div>
+
+                <div class="pkg-card featured">
+                    <div class="pkg-header">
+                        <h3>Night Safari</h3>
+                        <div class="price">$25<span>/person</span></div>
+                    </div>
+                    <ul class="pkg-features">
+                        <li>Nocturnal Animal View</li>
+                        <li>Expert Guide Included</li>
+                        <li>Complimentary Drinks</li>
+                    </ul>
+                    <a href="#booking-form" class="btn-select">Select Slot</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="booking-form" class="booking-section" data-aos="fade-right">
+        <div class="container">
+            <div class="booking-wrapper">
+                
+                <!-- Left Info Side -->
+                <div class="booking-info">
+                    <h2>Book Your Safari</h2>
+                    <p>Fill out the form to reserve your spot. Our team will confirm your booking via email.</p>
+                    <div class="safety-note">
+                        <strong>Welfare Note:</strong> All safaris follow strict animal safety protocols to ensure zero disturbance.
+                    </div>
+                </div>
+    
+                <!-- Right Form Side -->
+                <form class="actual-form" onsubmit="event.preventDefault(); myfun();">
+                    
+                    <!-- Full Name Field -->
+                    <div class="form-floating mb-4">
+                        <input type="text" class="form-control" id="floatingName" placeholder="Enter your name" required>
+                        <label for="floatingName">Full Name</label>
+                    </div>
+    
+                    <!-- Email Field -->
+                    <div class="form-floating mb-4">
+                        <input type="email" class="form-control" id="floatingEmail" placeholder="name@example.com" required>
+                        <label for="floatingEmail">Email Address</label>
+                    </div>
+                    
+                    <!-- Type & Date -->
+                    <div class="form-row">
+                        <div class="form-floating mb-4">
+                            <select class="form-select" id="floatingSelect" aria-label="Safari Type select">
+                                <option value="Day Expedition" selected>Day Expedition</option>
+                                <option value="Night Safari">Night Safari</option>
+                                <option value="Private Tour">Private Tour</option>
+                            </select>
+                            <label for="floatingSelect">Safari Type</label>
+                        </div>
+                        
+                        <div class="form-floating mb-4">
+                            <input type="date" class="form-control" id="floatingDate" placeholder="Date" required>
+                            <label for="floatingDate">Date</label>
+                        </div>
+                    </div>
+    
+                    <!-- Persons Field -->
+                    <div class="form-floating mb-4">
+                        <input type="number" class="form-control" id="floatingPersons" min="1" max="10" value="1" placeholder="Total Persons" required>
+                        <label for="floatingPersons">Total Persons</label>
+                    </div>
+    
+                    <button type="submit" class="btn-submit" onclick="myfun()">Confirm my Booking</button>
+                </form>
+    
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <section class="my-foot">
+        <footer class="footer">
+            <div class="container footer-content">
+                <div class="footer-col about">
+                    <img src="./CONTENT/FAV_ICON-removebg-preview.png" alt="Logo" class="footer-logo">
+                    <p>Experience the wildlife like never before at Central
+                        Zoo. A place of conservation and education.
+                    </p>
+                </div>
+
+                <div class="footer-col left">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About us</a></li>
+                        <li><a href="animals.html">Animals</a></li>
+                        <li><a href="safari.html">Safari Booking</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col right">
+                    <h3>Zoo Timings</h3>
+                    <p><span>Mon - Fri:</span> 9:00 AM - 7:00 PM</p>
+                    <p><span>Sat - Sun:</span> 9:00 AM - 8:00 PM</p>
+                    <p><span>Holidays:</span> 9:00 AM - 8:00 PM</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 Central Zoo | Designed for Excellence</p>
+            </div>
+        </footer>
+    </section>
+
+    <!-- JAVASCRIPT -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+    </script>
+
+    <!-- Functionality of packages buttons -->
+    <script src="main.js"></script>
+
+    <!-- BOOTSTRAP JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
