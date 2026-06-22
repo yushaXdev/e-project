@@ -15,24 +15,46 @@
     <!-- NAVBAR -->
 
     <body>
-        <nav class="navbar">
-            <div class="container nav-contain">
-                <a href="index.html" class="logo">
+        <nav class="navbar navbar-expand-lg fixed-top">
+            <div class="container nav-contain d-flex justify-content-between align-items-center">
+                <a href="index.html" class="logo navbar-brand m-0">
                     <img src="./CONTENT/LOGO.png" alt="Central Zoo Logo">
                 </a>
-
-                <ul class="nav-links">
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="about.html">About us</a></li>
-                    <li><a href="animals.html">Animals</a></li>
-                    <li><a href="safari.html">Safari booking</a></li>
-                    <li><a href="gallery.html">Gallery</a></li>
-                    <li><a href="events.html">Events</a></li>
-                    <li><a href="contact.html">Contact us</a></li>
-                </ul>
+        
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+        
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="nav-links navbar-nav ms-auto align-items-center">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="about.html">About us</a></li>
+                        
+                        <!-- ANIMALS DROPDOWN START -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link id-animals dropdown-toggle" href="animals.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Animals
+                            </a>
+                            <ul class="dropdown-menu custom-dropdown-menu">
+                                <li><a class="dropdown-item" href="mammals.html">Mammals</a></li>
+                                <li><a class="dropdown-item" href="birds.html">Birds Sanctuary</a></li>
+                                <li><a class="dropdown-item" href="reptiles.html">Reptiles</a></li>
+                                <li><a class="dropdown-item" href="aquatic.html">Aquatic Life</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item fw-bold text-center text-success" href="animals.html">View All Categories</a></li>
+                            </ul>
+                        </li>
+                        <!-- ANIMALS DROPDOWN END -->
+        
+                        <li class="nav-item"><a class="nav-link" href="safari.html">Safari booking</a></li>
+                        <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                        <li class="nav-item"><a class="nav-link" href="events.html">Events</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact us</a></li>
+                    </ul>
+                </div>
             </div>
-        </div>
-    </nav>
+        </nav>
+    
     <section class="about-hero text-center">
         <div class="reveal-wrapper"><h2 class="about-heading slice-text">About Central Zoo</h2></div>
         <div class="reveal-wrapper"><p class="subtitle slice-text">Connecting People with Wildlife Since 1980</p></div>
