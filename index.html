@@ -10,14 +10,44 @@
     <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
     <link rel="shortcut icon" href="./CONTENT/FAV_ICON-removebg-preview.png" type="image/x-icon">
 </head>
-
-<!-- NAVBAR -->
-
 <body>
+
+    <!-- loader -->
+     <div id="preloader">
+  <div class="preloader-content">
+    
+    <div class="paw-wrapper">
+      <svg viewBox="0 0 100 100" class="paw-svg">
+        <path class="paw-pad" d="M50 48C38 48 30 57 30 70C30 80 38 87 50 87C62 87 70 80 70 70C70 57 62 48 50 48Z" />
+        
+        <circle class="toe toe-1" cx="24" cy="42" r="7.5" />
+        <circle class="toe toe-2" cx="40" cy="29" r="8" />
+        <circle class="toe toe-3" cx="60" cy="29" r="8" />
+        <circle class="toe toe-4" cx="76" cy="42" r="7.5" />
+      </svg>
+    </div>
+
+    <div class="loader-text-wrap">
+      <h2 class="brand-title">CENTRAL ZOO</h2>
+      <p class="brand-subtitle">EXPLORE THE WILD</p>
+    </div>
+
+    <div class="progress-box">
+      <div class="progress-bar"></div>
+    </div>
+    
+    <div class="counter-wrap">
+      <span class="percentage">00</span><span class="percent-symbol">%</span>
+    </div>
+
+  </div>
+</div>
+
+    <!-- NAVBAR -->
     <nav class="navbar navbar-expand-lg fixed-top">
         <div class="container nav-contain d-flex justify-content-between align-items-center">
             <a href="index.html" class="logo navbar-brand m-0">
-                <img src="./CONTENT/LOGO.png" alt="Central Zoo Logo">
+                <img src="./CONTENT/FAV_ICON-removebg-preview.png" alt="Central Zoo Logo">
             </a>
     
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
@@ -192,7 +222,7 @@
             </div>
 
             <div class="footer-bottom">
-                <p>© 2026 Central Zoo | Designed for Excellence</p>
+                <p>© 2026 CENTRAL ZOO | APTECH E-PROJECT | YUSHA SHAHZAD</p>
             </div>
         </footer>
     </section>
@@ -289,5 +319,11 @@
 
 <!-- VANILLA TILT -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+
+<!-- GSAP -->
+ <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+<script src="main.js"></script>
 
 </html>
